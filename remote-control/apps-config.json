@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T17:25:07Z",
+  "updatedAt": "2026-12-27T19:25:37Z",
   "updatedBy": "Eclipse Core",
   "apps": {
     "akari": {
@@ -117,10 +117,10 @@
         "enable_ai_fallback": true,
         "enable_beta_ui": false,
         "enable_fast_sync": true,
-        "​auto_retry_empty_ocr_pages": true,
-        "​rolling_context_enabled": true,
-        "​hd_image_enhancer_enabled": true,
-        "​realesrgan_ai_upscaler_enabled": true
+        "auto_retry_empty_ocr_pages": true,
+        "rolling_context_enabled": true,
+        "hd_image_enhancer_enabled": true,
+        "realesrgan_ai_upscaler_enabled": true
       },
       "remoteVariables": {},
       "dynamicModules": []
@@ -190,11 +190,46 @@
         "show_labs_tab": true,
         "enable_ai_fallback": true,
         "enable_beta_ui": false,
-        "​ai_fixer_enabled": false,
-        "​online_gcc_fallback": false,
-        "​obsidian_theme_enabled": true
+        "ai_fixer_enabled": false,
+        "online_gcc_fallback": false,
+        "obsidian_theme_enabled": true
       },
       "remoteVariables": {},
+      "dynamicModules": []
+    },
+    "upscalexpro": {
+      "id": "upscalexpro",
+      "name": "UpscaleX Pro",
+      "sourceRepo": "Upscale-X-Pro",
+      "releaseRepo": "Upscale-X-Pro",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/eclipse-lab-dev\/Upscale-X-Pro\/main\/app\/src\/main\/res\/mipmap-xxxhdpi\/ic_launcher.png",
+      "maintenanceMode": false,
+      "maintenanceMessage": "UpscaleX Pro is undergoing scheduled maintenance. Please check back shortly.",
+      "noticeBanner": {
+        "enabled": false,
+        "title": "",
+        "message": "",
+        "severity": "info",
+        "actionUrl": ""
+      },
+      "featureFlags": {
+        "realesrgan_video_ai_enabled": true,
+        "gpu_fast_upscale_enabled": true,
+        "cloud_worker_enabled": true,
+        "splash_animation_enabled": true,
+        "background_service_enabled": true
+      },
+      "remoteVariables": {
+        "esrgan_x2_onnx_url": "https:\/\/huggingface.co\/fernandotonon\/QtMeshEditor-realesrgan-onnx\/resolve\/main\/RealESRGAN_x2plus.onnx",
+        "esrgan_x4_onnx_url": "https:\/\/huggingface.co\/fernandotonon\/QtMeshEditor-realesrgan-onnx\/resolve\/main\/RealESRGAN_x4plus.onnx",
+        "esrgan_anime_onnx_url": "https:\/\/huggingface.co\/vlad-grig\/realesr-general-x4v3-onnx\/resolve\/main\/onnx\/model.onnx",
+        "cloud_upscale_api_url": "",
+        "hero_image_url": "",
+        "splash_duration_ms": "1200",
+        "default_theme": "midnight_violet",
+        "max_output_height": "4320",
+        "max_output_bitrate_mbps": "60"
+      },
       "dynamicModules": []
     }
   }
