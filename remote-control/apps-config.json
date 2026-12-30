@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T19:25:37Z",
+  "updatedAt": "2026-12-30T14:52:27Z",
   "updatedBy": "Eclipse Core",
   "apps": {
     "akari": {
@@ -131,7 +131,7 @@
       "sourceRepo": "HyperShield",
       "releaseRepo": "HyperShield",
       "iconUrl": "https:\/\/raw.githubusercontent.com\/eclipse-lab-dev\/HyperShield\/main\/app\/src\/main\/res\/mipmap-xxxhdpi\/ic_launcher.png",
-      "maintenanceMode": false,
+      "maintenanceMode": true,
       "maintenanceMessage": "HyperShield protection definitions are being updated.",
       "noticeBanner": {
         "enabled": false,
